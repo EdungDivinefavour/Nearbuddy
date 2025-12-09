@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Nearbuddy</string>
+    <string name="title_activity_home">Home</string>
+    <string name="users">Users</string>
+    <string name="map">Map</string>
+    <string name="chats">Chats</string>
+    <string name="profile">Profile</string>
+    <string name="friendship_first">Friendship first…</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="register">Register</string>
+    <string name="already_have_an_account">Already have an account?</string>
+    <string name="enter_your_lastname">Enter your lastname</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="enter_your_firstname">Enter your firstname</string>
+    <string name="last_name">Last Name</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="first_name">First Name</string>
+    <string name="enter_your_email_address">Enter your email address</string>
+    <string name="get_started">Get Started</string>
+    <string name="send">Send</string>
+    <string name="Whats_your_email">What\'s your email?</string>
+    <string name="forgot_password_subheader">You\'ll receive a temporary link to reset your password withing a few minutes.</string>
+    <string name="home">Home</string>
+    <string name="let_s_find_a_friend_near_you">Let\'s find a friend near you</string>
+    <string name="home_greeting_generic">Hey there</string>
+    <string name="home_greeting">Hey %1$s</string>
+    <string name="username">Username</string>
+    <string name="enter_your_username">Enter your username (optional)</string>
+    <string name="prefer_to_show_username">Prefer to show username</string>
+    <string name="country">Country</string>
+    <string name="status">Status</string>
+    <string name="presence">Presence</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="save">Save</string>
+    <string name="logout">Logout</string>
+    <string name="profile_photo">Profile Photo</string>
+    <string name="edit_photo">Edit Photo</string>
+    <string name="select_image_source">Select Image Source</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="back">Back</string>
+    <string name="start_typing_to_send_a_message">Start typing to send a message...</string>
+    <string name="no_messages_found">No messages found. Find a new friend to start chatting</string>
+    
+    <!-- Error Messages -->
+    <string name="error_loading_profile">Error loading profile: %1$s</string>
+    <string name="error_updating_profile">Error updating profile: %1$s</string>
+    <string name="error_logging_out">Error logging out: %1$s</string>
+    <string name="error_login">Error: %1$s</string>
+    <string name="error_registration">Error: %1$s</string>
+    <string name="error_sending_message">Failed to send</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_failed_to_load_chats">Failed to load chats</string>
+    <string name="error_user_not_logged_in">User not logged in</string>
+    
+    <!-- Success Messages -->
+    <string name="success_profile_updated">Profile updated successfully</string>
+    <string name="success_profile_photo_updated">Profile photo updated successfully</string>
+    <string name="success_password_reset_sent">Your reset link was sent to %1$s!</string>
+    
+    <!-- Validation Messages -->
+    <string name="validation_first_name_required">First name is required and must be valid</string>
+    <string name="validation_last_name_required">Last name is required and must be valid</string>
+    <string name="validation_email_required">Email is required</string>
+    <string name="validation_email_invalid">Please enter a valid email address</string>
+    <string name="validation_password_required">Password is required</string>
+    <string name="validation_password_min_length">Password must be at least 8 characters</string>
+    
+    <!-- Permission Messages -->
+    <string name="permission_camera_required">Camera permission is required to take photos</string>
+    
+    <!-- Chat Messages -->
+    <string name="chat_no_messages_yet">No messages yet</string>
+    <string name="chat_start_chat">Start Chat</string>
+    <string name="chat_message_again">Message Again</string>
+    
+    <!-- User Details -->
+    <string name="user_country_not_specified">Not specified</string>
+    <string name="user_country_unknown">Unknown</string>
+    <string name="country_flag">Country Flag</string>
+</resources>

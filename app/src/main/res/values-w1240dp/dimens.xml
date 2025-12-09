@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="fab_margin">200dp</dimen>
+    <dimen name="activity_horizontal_margin">200dp</dimen>
+    <dimen name="form_component_max_width">800dp</dimen>
+</resources>
