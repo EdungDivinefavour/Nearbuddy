@@ -1,22 +1,14 @@
 # Nearbuddy
 
-Nearbuddy is an Android app that helps people connect with others nearby. The idea is simple: open the map, see who’s around, and start a chat if you’re in the mood to talk, study, or just meet someone new.
+An Android app for finding and chatting with people nearby. Open the map, see who's around, and start a conversation if you want to talk, study together, or just meet someone new.
 
-## Features
+## What it does
 
-### Location-Based Discovery
-- Shows nearby users on a Google Maps view with custom markers
-- Updates your location in real time so others can see you
-- Find people based on proximity
+The app shows nearby users on a map with custom markers. You can tap on someone to see their profile, then start chatting if you're interested. Your location updates in real time so others can find you too.
 
-### User Profiles
-- Set a display name (username or full name), upload a photo, pick a country, and set a short status
-- Status options like “Open to Chat”, “Looking for Study Buddy”, etc.
-- Online/offline presence indicators
+Users can set up profiles with a display name (username or real name), profile photo, country, and status like "Open to Chat" or "Looking for Study Buddy". There's also online/offline indicators so you know who's actually around.
 
-### Chatting
-- One-to-one chat rooms with message history
-- Chat list shows last message and timestamp
+Chats are one-to-one with full message history. The chat list shows the last message and timestamp for each conversation.
 
 ### Authentication & Security
 - Firebase Authentication (email/password)
@@ -59,72 +51,52 @@ app/src/main/java/ca/edung/nearbuddy/
 └── utils/             # Utility functions
 ```
 
-## Requirements
-- Android Studio Hedgehog or newer
-- JDK 11+
-- Android API 24+ (targeting 34)
-- Google Maps API key
-- Firebase project
+## Getting started
 
+You'll need Android Studio (Hedgehog or newer), JDK 11+, and an Android device/emulator running API 24+. You also need a Google Maps API key and a Firebase project set up.
 
-## Setup
+First, clone the repo and open it in Android Studio.
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd Nearbuddy
-   ```
+For Firebase:
+- Create a project in the [Firebase Console](https://console.firebase.google.com/)
+- Download `google-services.json` and drop it in the `app/` folder
+- Enable Email/Password authentication and Firestore
 
-2. **Configure Firebase**
-   - Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
-   - Download `google-services.json` and place it in the `app/` directory
-   - Enable Authentication (Email/Password) and Firestore in Firebase Console
+For Google Maps:
+- Get an API key from [Google Cloud Console](https://console.cloud.google.com/)
+- Create a `secrets.properties` file in the root directory with:
+  ```
+  MAPS_API_KEY=your_key_here
+  ```
 
-3. **Configure Google Maps**
-   - Get a Google Maps API key from [Google Cloud Console](https://console.cloud.google.com/)
-   - Create a `secrets.properties` file in the root directory:
-     ```properties
-     MAPS_API_KEY=your_maps_api_key_here
-     ```
-
-4. **Build and Run**
-   - Open the project in Android Studio
-   - Sync Gradle files
-   - Run the app on an emulator or physical device
+Then sync Gradle and run it. The app will request location permissions when you first land on the home screen.
 
 ## Permissions
 
-The app requires the following permissions:
-- **Location**: To find and display nearby users
-- **Camera**: To take profile photos
-- **Storage**: To upload profile images
-- **Internet**: For Firebase and Maps connectivity
+The app needs location, camera for profile photos, storage for uploading images, and internet for Firebase and maps.
 
 ## Testing
 
-The project includes some unit tests and instrumented tests:
-- Unit tests using JUnit, MockK, and Turbine
-- Android instrumented tests using Espresso
-- Hilt testing support for dependency injection testing
+There are some unit tests using JUnit, MockK, and Turbine, plus instrumented tests with Espresso. Hilt testing is set up too.
 
-Run tests with:
+Run them with:
 ```bash
-./gradlew test                  # Unit tests
-./gradlew connectedAndroidTest  # Instrumented tests
+./gradlew test
+./gradlew connectedAndroidTest
 ```
 
-## Building for Release
+## Building
 
-1. Configure your signing keys in `app/build.gradle`
-2. Build the release APK:
-   ```bash
-   ./gradlew assembleRelease
-   ```
-3. The APK will be generated in `app/release/`
+To build a release APK, configure your signing keys in `app/build.gradle`, then run:
+```bash
+./gradlew assembleRelease
+```
+
+The APK ends up in `app/release/`.
 
 
 ## License
 
-This project is private and free to use.
+Private project, feel free to use it.
 
 
