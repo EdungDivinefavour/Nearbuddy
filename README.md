@@ -1,12 +1,8 @@
 # Nearbuddy
 
-An Android app for finding and chatting with people nearby. Open the map, see who's around, and start a conversation if you want to talk, study together, or just meet someone new.
+An Android app for finding and chatting with people nearby. Shows users on a map with custom markers—tap someone to see their profile and start a conversation. Your location updates in real time so others can find you too.
 
-## What it does
-
-The app shows nearby users on a map with custom markers. You can tap on someone to see their profile, then start chatting if you're interested. Your location updates in real time so others can find you too.
-
-Users can set up profiles with a display name (username or real name), profile photo, country, and status like "Open to Chat" or "Looking for Study Buddy". There's also online/offline indicators so you know who's actually around.
+Users can set up profiles with a display name (username or real name), profile photo, country, and status like "Open to Chat" or "Looking for Study Buddy".
 
 Chats are one-to-one with full message history. The chat list shows the last message and timestamp for each conversation.
 
